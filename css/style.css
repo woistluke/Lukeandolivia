@@ -422,14 +422,17 @@ hr.rule {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   column-gap: 4rem;
-  row-gap: 1.5rem;
-  margin-top: 1.5rem;
+  row-gap: 2rem;
+  margin-top: 2rem;
 }
 
 .stay-option h4 {
-  font-size: 1.15rem;
-  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  margin: 0 0 0.5rem;
 }
+
+.stay-option p { margin: 0; }
 
 .stay-list {
   margin: 0.75rem 0 0;
@@ -437,7 +440,7 @@ hr.rule {
   color: var(--ink-soft);
 }
 
-.stay-list li { margin-bottom: 0.25rem; }
+.stay-list li { margin-bottom: 0.1rem; }
 
 @media (max-width: 780px) {
   .info-grid { grid-template-columns: 1fr; column-gap: 0; }
