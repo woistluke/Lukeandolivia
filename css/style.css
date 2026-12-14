@@ -415,8 +415,33 @@ hr.rule {
 
 .info-item p { color: var(--ink-soft); margin-bottom: 0; }
 
+/* Full-width item (Where to Stay) with its own two-column breakdown */
+.info-item--wide { grid-column: 1 / -1; }
+
+.stay-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 4rem;
+  row-gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.stay-option h4 {
+  font-size: 1.15rem;
+  margin: 0 0 0.4rem;
+}
+
+.stay-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--ink-soft);
+}
+
+.stay-list li { margin-bottom: 0.25rem; }
+
 @media (max-width: 780px) {
   .info-grid { grid-template-columns: 1fr; column-gap: 0; }
+  .stay-options { grid-template-columns: 1fr; }
 }
 
 /* ---- Things To Do ---- */
